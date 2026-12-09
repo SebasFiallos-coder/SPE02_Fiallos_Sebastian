@@ -39,7 +39,7 @@ P4         16      7        11         7
 
 Espera promedio: 4.00
 Retorno promedio: 8.00
-Respusta promedio: 4.00
+Respuesta promedio: 4.00
 ```
 
 ## Ejemplo propio
@@ -65,13 +65,11 @@ P5         9       0        1          0
 
 Espera promedio: 3.60
 Retorno promedio: 8.00
-Respusta promedio: 3.60
+Respuesta promedio: 3.60
 ```
 
 ## Conclusiones
 
--Los resultados del programa coinciden con el ejemplo modelo y con la resolucion a mano del ejemlpo propio.
-
--SFJ reduce la espera promedio porque atiende primero a los procesos cortos.
-
--Los procesos largos pueden quedar al final (en mi ejemplo P2 espera 11 unidades) y, si siguen llegando procesos cortos, podria sufrir inanicion.
+- Los resultados del programa coinciden con el ejemplo modelo y con la resolucion a mano del ejemplo propio.
+- SJF reduce la espera promedio porque atiende primero a los procesos cortos.
+- Los procesos largos pueden quedar al final (en mi ejemplo P2 espera 11 unidades) y, si siguen llegando procesos cortos, podrian sufrir inanicion.
